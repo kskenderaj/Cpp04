@@ -7,8 +7,8 @@ class Dog : public Animal {
 public:
     Dog();
     Dog(const Dog& other);
-    virtual ~Dog();
     Dog& operator=(const Dog& other);
+    virtual ~Dog();
     
     virtual void makeSound() const;
 };

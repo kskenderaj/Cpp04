@@ -8,8 +8,8 @@ public:
     // Orthodox Canonical Form
     WrongDog();
     WrongDog(const WrongDog& other);
-    virtual ~WrongDog();
     WrongDog& operator=(const WrongDog& other);
+    virtual ~WrongDog();
     
     // Member functions
     void makeSound() const;

@@ -12,8 +12,8 @@ public:
     // Orthodox Canonical Form
     WrongAnimal();
     WrongAnimal(const WrongAnimal& other);
-    virtual ~WrongAnimal();
     WrongAnimal& operator=(const WrongAnimal& other);
+    virtual ~WrongAnimal();
     
     // Member functions
     void makeSound() const;
